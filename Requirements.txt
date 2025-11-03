@@ -1,0 +1,1 @@
+Requirementspandas        # for data loading and cleaning  numpy         # for numerical operations  matplotlib    # for visualizations  seaborn       # for detailed statistical visualizations  scikit-learn  # for encoding, splitting, modeling, evaluation  
